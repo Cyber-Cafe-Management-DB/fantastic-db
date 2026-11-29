@@ -1,0 +1,19 @@
+{
+    "manifests":  [
+
+                  ],
+    "scannedAt":  "2026-11-29T03:58:46.8411061+03:00",
+    "rootPath":  "Z:\\",
+    "generatorVer":  "2.6.1",
+    "manifestCount":  0,
+    "rootId":  "DRIVE_Z",
+    "generator":  "CCMDM-Export.ps1",
+    "topLevel":  [
+                     {
+                         "exeHere":  false,
+                         "name":  "S.CCacheX",
+                         "isDir":  false
+                     }
+                 ],
+    "schemaVersion":  1
+}
