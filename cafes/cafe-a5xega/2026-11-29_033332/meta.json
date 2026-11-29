@@ -1,0 +1,295 @@
+{
+    "cafeName":  "cafe-a5xega",
+    "stamp":  "2026-11-29_033332",
+    "warning":  null,
+    "scannedAt":  "2026-11-29T03:34:40.6586792+03:00",
+    "userName":  "mrtymynext",
+    "scriptVersion":  "2.6.1",
+    "logFile":  "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\1\\ccmdm-20261129_033332.log",
+    "tokenLen":  93,
+    "skipDrive":  "C:\\",
+    "cafeSlug":  "cafe-a5xega",
+    "hostname":  "UCGEN",
+    "note":  "FolderManifest + cafe fingerprint for CCMDM. No game payloads.",
+    "schemaVersion":  1,
+    "guessed":  {
+                    "cafeAutomation":  null,
+                    "diskless":  "CCBoot",
+                    "gameMenu":  "NextPlay"
+                },
+    "roots":  [
+                  {
+                      "topLevelCount":  9,
+                      "rootId":  "DRIVE_A",
+                      "manifestCount":  12,
+                      "file":  "DRIVE_A.json",
+                      "rootPath":  "A:\\"
+                  },
+                  {
+                      "topLevelCount":  9,
+                      "rootId":  "DRIVE_D",
+                      "manifestCount":  48,
+                      "file":  "DRIVE_D.json",
+                      "rootPath":  "D:\\"
+                  },
+                  {
+                      "topLevelCount":  4,
+                      "rootId":  "DRIVE_E",
+                      "manifestCount":  3,
+                      "file":  "DRIVE_E.json",
+                      "rootPath":  "E:\\"
+                  },
+                  {
+                      "topLevelCount":  3,
+                      "rootId":  "DRIVE_S",
+                      "manifestCount":  313,
+                      "file":  "DRIVE_S.json",
+                      "rootPath":  "S:\\"
+                  },
+                  {
+                      "topLevelCount":  3,
+                      "rootId":  "DRIVE_U",
+                      "manifestCount":  5,
+                      "file":  "DRIVE_U.json",
+                      "rootPath":  "U:\\"
+                  },
+                  {
+                      "topLevelCount":  2,
+                      "rootId":  "DRIVE_V",
+                      "manifestCount":  1,
+                      "file":  "DRIVE_V.json",
+                      "rootPath":  "V:\\"
+                  },
+                  {
+                      "topLevelCount":  5,
+                      "rootId":  "DRIVE_W",
+                      "manifestCount":  17,
+                      "file":  "DRIVE_W.json",
+                      "rootPath":  "W:\\"
+                  },
+                  {
+                      "topLevelCount":  1,
+                      "rootId":  "DRIVE_Z",
+                      "manifestCount":  0,
+                      "file":  "DRIVE_Z.json",
+                      "rootPath":  "Z:\\"
+                  }
+              ],
+    "driveDiags":  {
+                       "DRIVE_Z":  [
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "S.CCacheX",
+                                           "isDir":  false
+                                       }
+                                   ],
+                       "DRIVE_W":  [
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "DISKSIZ",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "TKRGAME",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "PC109-D.vhd",
+                                           "isDir":  false
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "PC109-I.Win 25H2.CCBoot.vhd.vhd",
+                                           "isDir":  false
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "PC109-S.vhdx",
+                                           "isDir":  false
+                                       }
+                                   ],
+                       "DRIVE_A":  [
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "Diskless",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  true,
+                                           "name":  "Flash Programlar",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "Game Tools",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "Kurulum ISO",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  true,
+                                           "name":  "Programs",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "Repair",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  true,
+                                           "name":  "SDI",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "Service",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "Tricks",
+                                           "isDir":  true
+                                       }
+                                   ],
+                       "DRIVE_V":  [
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "Download Torrent",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "Store",
+                                           "isDir":  true
+                                       }
+                                   ],
+                       "DRIVE_U":  [
+                                       {
+                                           "exeHere":  true,
+                                           "name":  "Ucgen-COOP",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "ucgen-srv",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "steam.txt",
+                                           "isDir":  false
+                                       }
+                                   ],
+                       "DRIVE_D":  [
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "nextplay",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  true,
+                                           "name":  "NextPlay-UI",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  true,
+                                           "name":  "NextSkin",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  true,
+                                           "name":  "nvidia-621.35",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "OFFLINE",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "ONLINE",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  true,
+                                           "name":  "Roblox",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "SteamLibrary",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "saat.bat",
+                                           "isDir":  false
+                                       }
+                                   ],
+                       "DRIVE_E":  [
+                                       {
+                                           "exeHere":  true,
+                                           "name":  "Bilgisayardaki Oyunlar",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "DNZ OYUNLAR",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "Canvio-Ready_UM.pdf",
+                                           "isDir":  false
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "Instruction Manual for Safety and Comfort.pdf",
+                                           "isDir":  false
+                                       }
+                                   ],
+                       "DRIVE_S":  [
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "OFFLINE",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "ONLINE",
+                                           "isDir":  true
+                                       },
+                                       {
+                                           "exeHere":  false,
+                                           "name":  "SteamLib",
+                                           "isDir":  true
+                                       }
+                                   ]
+                   },
+    "osInfo":  {
+                   "ubr":  33158,
+                   "currentBuild":  "26100",
+                   "ntVersionString":  "Microsoft Windows NT 10.0.26100.0",
+                   "revision":  0,
+                   "editionId":  "ServerStandard",
+                   "productName":  "Windows Server 2025 Standard",
+                   "major":  10,
+                   "build":  26100,
+                   "architecture":  "64 bit",
+                   "displayVersion":  "24H2",
+                   "currentMajorVersionNumber":  10,
+                   "caption":  "Microsoft Windows Server 2025 Standard",
+                   "minor":  0,
+                   "friendly":  "Windows 11, version 24H2 (build 26100.33158) [64 bit]"
+               },
+    "maxDepth":  6,
+    "os":  "Windows 11, version 24H2 (build 26100.33158) [64 bit]",
+    "psVersion":  "5.1.26100.33158"
+}

@@ -1,0 +1,704 @@
+{
+    "desktopHints":  [
+                         {
+                             "categories":  [
+                                                "diskless"
+                                            ],
+                             "name":  "ccboot-diskless-architecture-spec.md",
+                             "target":  null
+                         },
+                         {
+                             "categories":  [
+                                                "diskless"
+                                            ],
+                             "name":  "CCVHDUsb.exe - Kısayol.lnk",
+                             "target":  "C:\\CCBoot\\CCVHDUsb.exe"
+                         },
+                         {
+                             "categories":  [
+                                                "diskless"
+                                            ],
+                             "name":  "Youngzsoftv2.cer",
+                             "target":  null
+                         },
+                         {
+                             "categories":  [
+                                                "diskless"
+                                            ],
+                             "name":  "CCBoot.lnk",
+                             "target":  "C:\\CCBoot\\CCBoot.exe"
+                         },
+                         {
+                             "categories":  [
+                                                "gameMenu"
+                                            ],
+                             "name":  "NextPlay OyunArşivi.lnk",
+                             "target":  "D:\\NextPlay-UI\\NextPlay.exe"
+                         }
+                     ],
+    "installPathsFound":  [
+                              {
+                                  "path":  "C:\\CCBoot",
+                                  "categories":  [
+                                                     "diskless"
+                                                 ]
+                              },
+                              {
+                                  "path":  "C:\\ProgramData\\NextPlay",
+                                  "categories":  [
+                                                     "gameMenu"
+                                                 ]
+                              }
+                          ],
+    "os":  {
+               "ubr":  33158,
+               "currentBuild":  "26100",
+               "ntVersionString":  "Microsoft Windows NT 10.0.26100.0",
+               "revision":  0,
+               "editionId":  "ServerStandard",
+               "productName":  "Windows Server 2025 Standard",
+               "major":  10,
+               "build":  26100,
+               "architecture":  "64 bit",
+               "displayVersion":  "24H2",
+               "currentMajorVersionNumber":  10,
+               "caption":  "Microsoft Windows Server 2025 Standard",
+               "minor":  0,
+               "friendly":  "Windows 11, version 24H2 (build 26100.33158) [64 bit]"
+           },
+    "guessed":  {
+                    "cafeAutomation":  null,
+                    "diskless":  "CCBoot",
+                    "gameMenu":  "NextPlay"
+                },
+    "servicesMatched":  [
+                            {
+                                "categories":  [
+                                                   "diskless"
+                                               ],
+                                "status":  "Running",
+                                "name":  "CCBoot",
+                                "displayName":  "CCBoot"
+                            },
+                            {
+                                "categories":  [
+                                                   "gameMenu"
+                                               ],
+                                "status":  "Running",
+                                "name":  "NextPlay GTAV Enchanced Server",
+                                "displayName":  "NextPlay GTAV Enchanced Server"
+                            },
+                            {
+                                "categories":  [
+                                                   "gameMenu"
+                                               ],
+                                "status":  "Stopped",
+                                "name":  "NextPlay Towny",
+                                "displayName":  "NextPlay Towny"
+                            }
+                        ],
+    "desktop":  {
+                    "paths":  [
+                                  "C:\\Users\\Administrator\\Desktop",
+                                  "C:\\Users\\Public\\Desktop"
+                              ],
+                    "items":  [
+                                  {
+                                      "target":  null,
+                                      "name":  "Crystal",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  true
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Defender-Control-main",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  true
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "HardDiskSentinel",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  true
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Notepad4",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  true
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "SEKMATIK BW",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  true
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "SkyLibrary_asar",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  true
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Steam Guncelle",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  true
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Steam Up",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  true
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "SteamUp",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  true
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Tongfang GK5CN4Z - GK5CN5Z - GK5CN5X Schematic And Boardview",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  true
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "ventoy-1.1.17",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  true
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "VMD",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  true
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "06TRpop25.rar",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "1000211158.jpg",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "1000211159.jpg",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "1000211160.jpg",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "202605030410_11250111.jpg",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "ac0c3646-05b4-45cf-938a-6460460e8d75.pdf",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "BTA2026000033074 Nolu EArşiv Fatura Detay Ekranı.pdf",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "S:\\OFFLINE\\Call of Duty - Modern Warfare 4 (2026)",
+                                      "name":  "Call of Duty - Modern Warfare 4 (2026) - Kısayol.lnk",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Call of Duty - Modern Warfare II [FitGirl Repack].torrent",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "ccboot-diskless-architecture-spec.md",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "cclisans.txt",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "C:\\CCBoot\\CCVHDUsb.exe",
+                                      "name":  "CCVHDUsb.exe - Kısayol.lnk",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "C:\\Users\\Administrator\\AppData\\Local\\Programs\\cursor\\Cursor.exe",
+                                      "name":  "Cursor.lnk",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "CursorUserSetup-x64-3.30.14.exe",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "ESE2026000000728_1E14F445-F9E5-4EAA-A082-367FE7F0130C.pdf",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "GA503RM IT8252E248A keyboard dump.bin",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Google.Chrome.Ayar.zip",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Grand Theft Auto V Legacy [FitGirl Repack].torrent",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "GTA5-Update v1 33-RELOADED.torrent",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "GTAVUcgenMod.bat",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "GTAV_FIX.rar",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "imajj.txt",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "inceleme.exe",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "indir.pdf",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "logo.png",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "MAS_AIO.cmd",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Microsoft Office 365 Pro Plus 16.0.20326.20144 X64.zip",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Microsoft.Activation.Scripts.zip",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "MPA2026000003832_5EB2DE8D-8B29-448B-B40E-F4E357F4B147.pdf",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "NextAccounts.Agent-win-Setup.exe",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Office 2019 Pro Plus 16.0.10417.20207 X64.zip",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Office.2016.2024.365.x64.zip",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "opencode-desktop-win-x64.exe",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "pc-call-of-duty-modern-warfare-savegame.7z",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Pixeldrain.exe",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "PixeldrainHizLimiti.zip",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "players.zip",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "pricedown bl.ttf",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Problems and Solutions.txt",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "profil.jpg",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Resident Evil Requiem.url",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "saat.bat",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "saat.rar",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "ScriptHookV_3889.0_1158.13.zip",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Search.exe",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Sky Library\\Sky Library.exe",
+                                      "name":  "Sky Library.lnk",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Sky-Library-App-1.6.0.zip",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Sky.Library.Setup.1.6.0.exe",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "SoH-Dewey-Bravo-Win64.zip",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "UP02026000000001_ac0c3646-05b4-45cf-938a-6460460e8d75.pdf",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "VMD_Driver.zip",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Win10_LTSC_1809_X64_26.02.2024.iso",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Win10_LTSC_21H2_X64_6.10.2026.iso",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Windows 11 25H2 ( IS-26200.7171 ).iso",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "WolfClassic-Setup-636.zip",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "WolfClassic-Setup.exe",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "Youngzsoftv2.cer",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "C:\\Program Files\\Google\\Chrome\\Application\\chrome_proxy.exe",
+                                      "name":  "YouTube Music.lnk",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "[oyunindir.vip]Call_of_Duty_-_MW2CR_Repack (1).torrent",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  null,
+                                      "name":  "{1210E653-BCD1-4C48-AA97-F0C42FD8F47C}.png",
+                                      "desktopRoot":  "C:\\Users\\Administrator\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "C:\\Program Files\\EA Games\\Apex\\r5apex_dx12.exe",
+                                      "name":  "Apex Legends.lnk",
+                                      "desktopRoot":  "C:\\Users\\Public\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "S:\\OFFLINE\\Call of Duty - Modern Warfare 2 CR\\MW2CR.exe",
+                                      "name":  "Call of Duty - Modern Warfare 2 CR.lnk",
+                                      "desktopRoot":  "C:\\Users\\Public\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "S:\\OFFLINE\\Call of Duty - Modern Warfare II\\_start_singleplayer.bat",
+                                      "name":  "Call of Duty - MWII Campaign.lnk",
+                                      "desktopRoot":  "C:\\Users\\Public\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "S:\\OFFLINE\\Call of Duty - Modern Warfare II\\_start_multiplayer.bat",
+                                      "name":  "Call of Duty - MWII Multiplayer.lnk",
+                                      "desktopRoot":  "C:\\Users\\Public\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "C:\\CCBoot\\CCBoot.exe",
+                                      "name":  "CCBoot.lnk",
+                                      "desktopRoot":  "C:\\Users\\Public\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "S:\\OFFLINE\\EA SPORTS FC 27\\FC27.exe",
+                                      "name":  "EA SPORTS FC 27.lnk",
+                                      "desktopRoot":  "C:\\Users\\Public\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+                                      "name":  "Google Chrome.lnk",
+                                      "desktopRoot":  "C:\\Users\\Public\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "S:\\OFFLINE\\Legend of Zelda - Ocarina of Time\\lichii.exe",
+                                      "name":  "Legend of Zelda - Ocarina of Time.lnk",
+                                      "desktopRoot":  "C:\\Users\\Public\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "C:\\Program Files\\LTK Manager\\ltk-manager.exe",
+                                      "name":  "LTK Manager.lnk",
+                                      "desktopRoot":  "C:\\Users\\Public\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "D:\\NextPlay-UI\\NextPlay.exe",
+                                      "name":  "NextPlay OyunArşivi.lnk",
+                                      "desktopRoot":  "C:\\Users\\Public\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "C:\\Users\\Administrator\\Desktop\\SteamUp\\UP\\Steam.exe",
+                                      "name":  "Steam.lnk",
+                                      "desktopRoot":  "C:\\Users\\Public\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "C:\\Program Files (x86)\\WinSCP\\WinSCP.exe",
+                                      "name":  "WinSCP.lnk",
+                                      "desktopRoot":  "C:\\Users\\Public\\Desktop",
+                                      "isDir":  false
+                                  },
+                                  {
+                                      "target":  "D:\\ONLINE\\WolfClassic\\WolfClassic.exe",
+                                      "name":  "WolfClassic.lnk",
+                                      "desktopRoot":  "C:\\Users\\Public\\Desktop",
+                                      "isDir":  false
+                                  }
+                              ]
+                },
+    "processesMatched":  [
+                             {
+                                 "categories":  [
+                                                    "diskless"
+                                                ],
+                                 "path":  "C:\\CCBoot\\CCBoot.exe",
+                                 "name":  "CCBoot"
+                             },
+                             {
+                                 "categories":  [
+                                                    "diskless"
+                                                ],
+                                 "path":  "C:\\CCBoot\\CCBoot.exe",
+                                 "name":  "CCBoot"
+                             },
+                             {
+                                 "categories":  [
+                                                    "gameMenu"
+                                                ],
+                                 "path":  "C:\\ProgramData\\NextPlay\\coretemp\\CoreTemp.exe",
+                                 "name":  "CoreTemp"
+                             },
+                             {
+                                 "categories":  [
+                                                    "gameMenu"
+                                                ],
+                                 "path":  "D:\\OFFLINE\\GTA V NextPlay Mod\\GTA5_Enhanced.exe",
+                                 "name":  "GTA5_Enhanced"
+                             },
+                             {
+                                 "categories":  [
+                                                    "gameMenu"
+                                                ],
+                                 "path":  "D:\\NextPlay-UI\\current\\NextPlay.exe",
+                                 "name":  "NextPlay"
+                             },
+                             {
+                                 "categories":  [
+                                                    "gameMenu"
+                                                ],
+                                 "path":  "D:\\NextPlay-UI\\current\\NextPlay.exe",
+                                 "name":  "NextPlay"
+                             },
+                             {
+                                 "categories":  [
+                                                    "gameMenu"
+                                                ],
+                                 "path":  "C:\\Users\\Administrator\\AppData\\Local\\NextPlay.Server.Admin\\current\\NextPlayAgent.exe",
+                                 "name":  "NextPlayAgent"
+                             },
+                             {
+                                 "categories":  [
+                                                    "gameMenu"
+                                                ],
+                                 "path":  "C:\\NextPlay\\GTAV Enchanced Server\\NextPlayHizmet.exe",
+                                 "name":  "NextPlayHizmet"
+                             },
+                             {
+                                 "categories":  [
+                                                    "gameMenu"
+                                                ],
+                                 "path":  "C:\\Users\\Administrator\\AppData\\Local\\NextPlay.Server.Admin\\current\\resources\\backend-bundle\\node.exe",
+                                 "name":  "node"
+                             },
+                             {
+                                 "categories":  [
+                                                    "gameMenu"
+                                                ],
+                                 "path":  "D:\\OFFLINE\\GTA V NextPlay Mod\\PlayGTAV.exe",
+                                 "name":  "PlayGTAV"
+                             },
+                             {
+                                 "categories":  [
+                                                    "gameMenu"
+                                                ],
+                                 "path":  "C:\\NextPlay\\GTAV Enchanced Server\\enhanced coop\\RageCoop.Server.exe",
+                                 "name":  "RageCoop.Server"
+                             },
+                             {
+                                 "categories":  [
+                                                    "gameMenu"
+                                                ],
+                                 "path":  "C:\\NextPlay\\GTAV Enchanced Server\\enhanced race\\RageCoop.Server.exe",
+                                 "name":  "RageCoop.Server"
+                             }
+                         ]
+}

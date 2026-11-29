@@ -1,0 +1,479 @@
+{
+    "manifests":  [
+                      {
+                          "manifestHash":  "9bfe207d3a2fc4f947f5d78832698fbc1742ff40d57442c6a408a0bb918732ec",
+                          "entries":  [
+                                          "CLIENT WIN 11 ICIN/",
+                                          "CCBoot 2025 Build 1213.exe",
+                                          "RCTECH-KEYSSHA1.cer",
+                                          "RCTECH-KEYSSHA256.cer"
+                                      ],
+                          "steamAppId":  null,
+                          "folderPath":  "A:\\Diskless\\CCBOOT Klasik\\Setup\\CCBOOT CLOUD OFFLINE 2025\\CCBOOT CLOUD OFFLINE 2025\\CCBOOT CLOUD OFFLINE 2025",
+                          "schemaVersion":  1,
+                          "exePath":  "A:\\Diskless\\CCBOOT Klasik\\Setup\\CCBOOT CLOUD OFFLINE 2025\\CCBOOT CLOUD OFFLINE 2025\\CCBOOT CLOUD OFFLINE 2025\\CCBoot 2025 Build 1213.exe",
+                          "exeMetadata":  [
+                                              {
+                                                  "size":  34635423,
+                                                  "companyName":  "Youngzsoft",
+                                                  "relativePath":  "CCBoot 2025 Build 1213.exe",
+                                                  "fileVersion":  "1.2.1.3",
+                                                  "productName":  "CCBoot 2025 Build 1213",
+                                                  "name":  "CCBoot 2025 Build 1213.exe",
+                                                  "productVersion":  "1.2.1.3",
+                                                  "originalFilename":  "CCBoot 2025 Build 1213.exe"
+                                              }
+                                          ]
+                      },
+                      {
+                          "manifestHash":  "bc2d057de79ade4bbc2039d213a8249d36bc83215f0879bb46ee6dc98ebca489",
+                          "entries":  [
+                                          "CLIENT WIN 11 ICIN/",
+                                          "CRACK/",
+                                          "ccbootsetup.exe"
+                                      ],
+                          "steamAppId":  null,
+                          "folderPath":  "A:\\Diskless\\CCBOOT Klasik\\Setup\\CCBOOT KLASIK WIN11 DESTEGI",
+                          "schemaVersion":  1,
+                          "exePath":  "A:\\Diskless\\CCBOOT Klasik\\Setup\\CCBOOT KLASIK WIN11 DESTEGI\\ccbootsetup.exe",
+                          "exeMetadata":  [
+                                              {
+                                                  "size":  28294920,
+                                                  "companyName":  "www.ccboot.com                                              ",
+                                                  "relativePath":  "ccbootsetup.exe",
+                                                  "fileVersion":  "                    ",
+                                                  "productName":  "CCBoot                                                      ",
+                                                  "name":  "ccbootsetup.exe",
+                                                  "productVersion":  "                                                  ",
+                                                  "originalFilename":  ""
+                                              }
+                                          ]
+                      },
+                      {
+                          "manifestHash":  "2bdf6c7a1c63f869c559518cbf8f5e5247c39a9b0c8cb3787f15cc9ee91f10f3",
+                          "entries":  [
+                                          "CCBootPNP 20240318.exe",
+                                          "fix_pnp.bat",
+                                          "vssfix.bat"
+                                      ],
+                          "steamAppId":  null,
+                          "folderPath":  "A:\\Diskless\\CCBOOT Klasik\\Setup\\CCBOOT Sanal Secure Boot\\CCBoot Client Fix Uefi 2019\\CCBoot Client Fix Uefi 2019 แท้",
+                          "schemaVersion":  1,
+                          "exePath":  "A:\\Diskless\\CCBOOT Klasik\\Setup\\CCBOOT Sanal Secure Boot\\CCBoot Client Fix Uefi 2019\\CCBoot Client Fix Uefi 2019 แท้\\CCBootPNP 20240318.exe",
+                          "exeMetadata":  [
+                                              {
+                                                  "size":  1359352,
+                                                  "companyName":  "Youngzsoft",
+                                                  "relativePath":  "CCBootPNP 20240318.exe",
+                                                  "fileVersion":  "3.0",
+                                                  "productName":  "CCBootPNP",
+                                                  "name":  "CCBootPNP 20240318.exe",
+                                                  "productVersion":  "3.0",
+                                                  "originalFilename":  "CCBootPNP.exe"
+                                              }
+                                          ]
+                      },
+                      {
+                          "manifestHash":  "e3277728c480d5a2f46afafd1402559829a74fc034aa5f75dedca12d4e7ff9b1",
+                          "entries":  [
+                                          "Extra/",
+                                          "Google Chrome 156.0.8078.48 + Ayarli.exe",
+                                          "Office 2019 Pro Plus 16.0.10417.20207 X64.exe",
+                                          "Visual C++ Redist Installer 1.7.9.exe",
+                                          "WinRAR 7.23.exe"
+                                      ],
+                          "steamAppId":  null,
+                          "folderPath":  "A:\\Flash Programlar",
+                          "schemaVersion":  1,
+                          "exePath":  "A:\\Flash Programlar\\Office 2019 Pro Plus 16.0.10417.20207 X64.exe",
+                          "exeMetadata":  [
+                                              {
+                                                  "size":  304505357,
+                                                  "companyName":  "SolidShare",
+                                                  "relativePath":  "Google Chrome 156.0.8078.48 + Ayarli.exe",
+                                                  "fileVersion":  "156.0.8078.48",
+                                                  "productName":  "Google Chrome + Ayarli",
+                                                  "name":  "Google Chrome 156.0.8078.48 + Ayarli.exe",
+                                                  "productVersion":  "156.0.8078.48",
+                                                  "originalFilename":  ""
+                                              },
+                                              {
+                                                  "size":  1776558942,
+                                                  "companyName":  "",
+                                                  "relativePath":  "Office 2019 Pro Plus 16.0.10417.20207 X64.exe",
+                                                  "fileVersion":  "",
+                                                  "productName":  "",
+                                                  "name":  "Office 2019 Pro Plus 16.0.10417.20207 X64.exe",
+                                                  "productVersion":  "",
+                                                  "originalFilename":  ""
+                                              },
+                                              {
+                                                  "size":  32646430,
+                                                  "companyName":  "SolidShare",
+                                                  "relativePath":  "Visual C++ Redist Installer 1.7.9.exe",
+                                                  "fileVersion":  "1.7.9",
+                                                  "productName":  "Visual C++ Redist Installer",
+                                                  "name":  "Visual C++ Redist Installer 1.7.9.exe",
+                                                  "productVersion":  "1.7.9",
+                                                  "originalFilename":  ""
+                                              },
+                                              {
+                                                  "size":  3804784,
+                                                  "companyName":  "WinRAR 7.23",
+                                                  "relativePath":  "WinRAR 7.23.exe",
+                                                  "fileVersion":  "7.23",
+                                                  "productName":  "WinRAR 7.23",
+                                                  "name":  "WinRAR 7.23.exe",
+                                                  "productVersion":  "7.23",
+                                                  "originalFilename":  ""
+                                              }
+                                          ]
+                      },
+                      {
+                          "manifestHash":  "8271f6e6e2a985eadf860ea2f5d0bf7660b15599c51f97ef1692467df7696b97",
+                          "entries":  [
+                                          "Resources/",
+                                          "Lidgren.Network.xml",
+                                          "panel.json",
+                                          "RageCoop.Core.dll",
+                                          "RageCoop.Core.xml",
+                                          "RageCoop.Server.deps.json",
+                                          "RageCoop.Server.dll",
+                                          "RageCoop.Server.exe",
+                                          "RageCoop.Server.runtimeconfig.json",
+                                          "RageCoop.Server.xml",
+                                          "Settings.xml"
+                                      ],
+                          "steamAppId":  null,
+                          "folderPath":  "A:\\Game Tools\\NextPlay GTAV Enchanced Server\\enhanced coop",
+                          "schemaVersion":  1,
+                          "exePath":  "A:\\Game Tools\\NextPlay GTAV Enchanced Server\\enhanced coop\\RageCoop.Server.exe",
+                          "exeMetadata":  [
+                                              {
+                                                  "size":  165376,
+                                                  "companyName":  "NextPlay",
+                                                  "relativePath":  "RageCoop.Server.exe",
+                                                  "fileVersion":  "1.5.4.5",
+                                                  "productName":  "NextPlay CO-OP",
+                                                  "name":  "RageCoop.Server.exe",
+                                                  "productVersion":  "1.5.4.5",
+                                                  "originalFilename":  "RageCoop.Server.dll"
+                                              }
+                                          ]
+                      },
+                      {
+                          "manifestHash":  "3dbd606e94f1ce3291709fa772231b84b8bdbc155d36f159f8c3f805eaf32f47",
+                          "entries":  [
+                                          "Resources/",
+                                          "panel.json",
+                                          "RageCoop.Core.dll",
+                                          "RageCoop.Server.deps.json",
+                                          "RageCoop.Server.dll",
+                                          "RageCoop.Server.exe",
+                                          "RageCoop.Server.runtimeconfig.json",
+                                          "Settings.xml"
+                                      ],
+                          "steamAppId":  null,
+                          "folderPath":  "A:\\Game Tools\\NextPlay GTAV Enchanced Server\\enhanced race",
+                          "schemaVersion":  1,
+                          "exePath":  "A:\\Game Tools\\NextPlay GTAV Enchanced Server\\enhanced race\\RageCoop.Server.exe",
+                          "exeMetadata":  [
+                                              {
+                                                  "size":  165376,
+                                                  "companyName":  "NextPlay",
+                                                  "relativePath":  "RageCoop.Server.exe",
+                                                  "fileVersion":  "1.5.4.5",
+                                                  "productName":  "NextPlay CO-OP",
+                                                  "name":  "RageCoop.Server.exe",
+                                                  "productVersion":  "1.5.4.5",
+                                                  "originalFilename":  "RageCoop.Server.dll"
+                                              }
+                                          ]
+                      },
+                      {
+                          "manifestHash":  "501606e4dd7e939fef924d342912138490508752b55e6e3b78cf733e25167a3f",
+                          "entries":  [
+                                          "baseq3/",
+                                          "quake3.exe"
+                                      ],
+                          "steamAppId":  null,
+                          "folderPath":  "A:\\Game Tools\\Oyunindir.vip Quake III Arena\\Quake III Arena",
+                          "schemaVersion":  1,
+                          "exePath":  "A:\\Game Tools\\Oyunindir.vip Quake III Arena\\Quake III Arena\\quake3.exe",
+                          "exeMetadata":  [
+                                              {
+                                                  "size":  852025,
+                                                  "companyName":  "",
+                                                  "relativePath":  "quake3.exe",
+                                                  "fileVersion":  "",
+                                                  "productName":  "",
+                                                  "name":  "quake3.exe",
+                                                  "productVersion":  "",
+                                                  "originalFilename":  ""
+                                              }
+                                          ]
+                      },
+                      {
+                          "manifestHash":  "5c47960f7dd9688506f944d00f868ae7fe3c3c3a48dfac9a4a749850ef3e0ac7",
+                          "entries":  [
+                                          "baseq3/",
+                                          "Docs/",
+                                          "ExcessivePlus/",
+                                          "Freon/",
+                                          "OSP/",
+                                          "Q3Plus/",
+                                          "SexyFraggers/",
+                                          "UnFreeze/",
+                                          "XQ3E Clients/",
+                                          "Quake III Arena.jpg",
+                                          "XQ3E-OpenGL.x64.exe",
+                                          "XQ3E-Vulkan.x64.exe"
+                                      ],
+                          "steamAppId":  null,
+                          "folderPath":  "A:\\Game Tools\\Q3A-v1.32e-REMASTERED\\01. Quake III Arena v1.32e",
+                          "schemaVersion":  1,
+                          "exePath":  "A:\\Game Tools\\Q3A-v1.32e-REMASTERED\\01. Quake III Arena v1.32e\\XQ3E-Vulkan.x64.exe",
+                          "exeMetadata":  [
+                                              {
+                                                  "size":  2522112,
+                                                  "companyName":  "",
+                                                  "relativePath":  "XQ3E-OpenGL.x64.exe",
+                                                  "fileVersion":  "",
+                                                  "productName":  "",
+                                                  "name":  "XQ3E-OpenGL.x64.exe",
+                                                  "productVersion":  "",
+                                                  "originalFilename":  ""
+                                              },
+                                              {
+                                                  "size":  2809856,
+                                                  "companyName":  "",
+                                                  "relativePath":  "XQ3E-Vulkan.x64.exe",
+                                                  "fileVersion":  "",
+                                                  "productName":  "",
+                                                  "name":  "XQ3E-Vulkan.x64.exe",
+                                                  "productVersion":  "",
+                                                  "originalFilename":  ""
+                                              }
+                                          ]
+                      },
+                      {
+                          "manifestHash":  "ba8a9ac4967202c347639a0f1f8dc3e5cd2cd32e657e6951ea6fed476b5f29c9",
+                          "entries":  [
+                                          ".trex/",
+                                          "baseq3/",
+                                          "rtx-remix/",
+                                          "d3d8to9.dll",
+                                          "d3d9.dll",
+                                          "opengl32.dll",
+                                          "Q3RTX_README_INSTALL_v075.txt",
+                                          "QindieGL.ini",
+                                          "quake3e.exe",
+                                          "rtx.conf",
+                                          "user.conf"
+                                      ],
+                          "steamAppId":  null,
+                          "folderPath":  "A:\\Game Tools\\q3rtx_mod_06082026_v075_Quakecon_2026\\Quake III Arena RTX v0.7.5 (QuakeCon)",
+                          "schemaVersion":  1,
+                          "exePath":  "A:\\Game Tools\\q3rtx_mod_06082026_v075_Quakecon_2026\\Quake III Arena RTX v0.7.5 (QuakeCon)\\quake3e.exe",
+                          "exeMetadata":  [
+                                              {
+                                                  "size":  1935872,
+                                                  "companyName":  "",
+                                                  "relativePath":  "quake3e.exe",
+                                                  "fileVersion":  "",
+                                                  "productName":  "",
+                                                  "name":  "quake3e.exe",
+                                                  "productVersion":  "",
+                                                  "originalFilename":  ""
+                                              }
+                                          ]
+                      },
+                      {
+                          "manifestHash":  "e50f2596e58ab9712e61fb17e23b13fcaec3489f9e8bf551e71b28e9dd1dddd1",
+                          "entries":  [
+                                          "7-Zip/",
+                                          "Adobe Acrobat Classic/",
+                                          "AIDA64 Engineer/",
+                                          "All.In.One.Runtimes/",
+                                          "Autoruns/",
+                                          "ByClick2.4.33/",
+                                          "CCleaner.Pro/",
+                                          "CCVHDUsb/",
+                                          "CrystalDiskMark6/",
+                                          "Defender.Remover.13/",
+                                          "Google Chrome 153.0.8010.48/",
+                                          "IPLogImzalayiciSetup5.0/",
+                                          "Java 8 Update 503/",
+                                          "K-Lite Codec Pack 20.0.0/",
+                                          "L110-L210-L300-L350-L355 Reset/",
+                                          "Microsoft Office 365 Pro Plus/",
+                                          "Mozilla.Firefox.Ayar/",
+                                          "PanCafe Hızlı Açılış/",
+                                          "PanCafePro_3.3.2/",
+                                          "PrimoCache/",
+                                          "RevoUninstaller_Portable/",
+                                          "Spotify 1.3.0.277/",
+                                          "StartAllBack/",
+                                          "Teknik-Servis-Programlar/",
+                                          "Visual-C-Runtimes/",
+                                          "Microsoft Office 365 Pro Plus 16.0.20326.20144 X64.exe",
+                                          "NextAccounts.Agent-win-Setup.exe"
+                                      ],
+                          "steamAppId":  null,
+                          "folderPath":  "A:\\Programs",
+                          "schemaVersion":  1,
+                          "exePath":  "A:\\Programs\\Microsoft Office 365 Pro Plus 16.0.20326.20144 X64.exe",
+                          "exeMetadata":  [
+                                              {
+                                                  "size":  3236706047,
+                                                  "companyName":  "",
+                                                  "relativePath":  "Microsoft Office 365 Pro Plus 16.0.20326.20144 X64.exe",
+                                                  "fileVersion":  "",
+                                                  "productName":  "",
+                                                  "name":  "Microsoft Office 365 Pro Plus 16.0.20326.20144 X64.exe",
+                                                  "productVersion":  "",
+                                                  "originalFilename":  ""
+                                              },
+                                              {
+                                                  "size":  83955461,
+                                                  "companyName":  "NextAccounts",
+                                                  "relativePath":  "NextAccounts.Agent-win-Setup.exe",
+                                                  "fileVersion":  "1.1.106",
+                                                  "productName":  "Next Accounts",
+                                                  "name":  "NextAccounts.Agent-win-Setup.exe",
+                                                  "productVersion":  "1.1.106",
+                                                  "originalFilename":  ""
+                                              }
+                                          ]
+                      },
+                      {
+                          "manifestHash":  "2e2cf92669bedb0fd5d60a84ccad9b467514971de52472e4ab76f64a0d6ae46b",
+                          "entries":  [
+                                          "Drivers/",
+                                          "Index/",
+                                          "logs/",
+                                          "Tools/",
+                                          "Nextplay.cloud.url",
+                                          "sdi.cfg",
+                                          "SDI_auto.bat",
+                                          "SDI_R2608.exe",
+                                          "SDI_x64_R2608.exe"
+                                      ],
+                          "steamAppId":  null,
+                          "folderPath":  "A:\\SDI",
+                          "schemaVersion":  1,
+                          "exePath":  "A:\\SDI\\SDI_x64_R2608.exe",
+                          "exeMetadata":  [
+                                              {
+                                                  "size":  5181440,
+                                                  "companyName":  "www.SamLab.ws",
+                                                  "relativePath":  "SDI_R2608.exe",
+                                                  "fileVersion":  "2.26 2.26.8",
+                                                  "productName":  "SamLab Driver Installer",
+                                                  "name":  "SDI_R2608.exe",
+                                                  "productVersion":  "2.26.8",
+                                                  "originalFilename":  "SDI_2.26.8.exe"
+                                              },
+                                              {
+                                                  "size":  5599744,
+                                                  "companyName":  "www.SamLab.ws",
+                                                  "relativePath":  "SDI_x64_R2608.exe",
+                                                  "fileVersion":  "2.26 2.26.8",
+                                                  "productName":  "SamLab Driver Installer",
+                                                  "name":  "SDI_x64_R2608.exe",
+                                                  "productVersion":  "2.26.8",
+                                                  "originalFilename":  "SDI_2.26.8.exe"
+                                              }
+                                          ]
+                      },
+                      {
+                          "manifestHash":  "33a7c8f5420d72519f2335c24f5655cd87864209855a67aa60526351d64d0ce2",
+                          "entries":  [
+                                          "README.md",
+                                          "Wub.exe",
+                                          "Wub.ini",
+                                          "Wub_x64.exe"
+                                      ],
+                          "steamAppId":  null,
+                          "folderPath":  "A:\\Service\\Defender Virus License\\Windows-Update-Blocker-main",
+                          "schemaVersion":  1,
+                          "exePath":  "A:\\Service\\Defender Virus License\\Windows-Update-Blocker-main\\Wub_x64.exe",
+                          "exeMetadata":  [
+                                              {
+                                                  "size":  810000,
+                                                  "companyName":  "www.sordum.org",
+                                                  "relativePath":  "Wub.exe",
+                                                  "fileVersion":  "1.8.0.0",
+                                                  "productName":  "",
+                                                  "name":  "Wub.exe",
+                                                  "productVersion":  "1.8.0.0",
+                                                  "originalFilename":  "Wub.exe"
+                                              },
+                                              {
+                                                  "size":  961600,
+                                                  "companyName":  "www.sordum.org",
+                                                  "relativePath":  "Wub_x64.exe",
+                                                  "fileVersion":  "1.8.0.0",
+                                                  "productName":  "",
+                                                  "name":  "Wub_x64.exe",
+                                                  "productVersion":  "1.8.0.0",
+                                                  "originalFilename":  "Wub.exe"
+                                              }
+                                          ]
+                      }
+                  ],
+    "scannedAt":  "2026-11-29T03:33:33.6140191+03:00",
+    "rootPath":  "A:\\",
+    "generatorVer":  "2.6.1",
+    "manifestCount":  12,
+    "rootId":  "DRIVE_A",
+    "generator":  "CCMDM-Export.ps1",
+    "topLevel":  [
+                     {
+                         "exeHere":  false,
+                         "name":  "Diskless",
+                         "isDir":  true
+                     },
+                     {
+                         "exeHere":  true,
+                         "name":  "Flash Programlar",
+                         "isDir":  true
+                     },
+                     {
+                         "exeHere":  false,
+                         "name":  "Game Tools",
+                         "isDir":  true
+                     },
+                     {
+                         "exeHere":  false,
+                         "name":  "Kurulum ISO",
+                         "isDir":  true
+                     },
+                     {
+                         "exeHere":  true,
+                         "name":  "Programs",
+                         "isDir":  true
+                     },
+                     {
+                         "exeHere":  false,
+                         "name":  "Repair",
+                         "isDir":  true
+                     },
+                     {
+                         "exeHere":  true,
+                         "name":  "SDI",
+                         "isDir":  true
+                     },
+                     {
+                         "exeHere":  false,
+                         "name":  "Service",
+                         "isDir":  true
+                     },
+                     {
+                         "exeHere":  false,
+                         "name":  "Tricks",
+                         "isDir":  true
+                     }
+                 ],
+    "schemaVersion":  1
+}

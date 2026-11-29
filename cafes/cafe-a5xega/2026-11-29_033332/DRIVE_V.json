@@ -1,0 +1,62 @@
+{
+    "manifests":  [
+                      {
+                          "manifestHash":  "9c826d3aeeabe8fd8a4ae12b18cec3065f2c78884ede688814abd4eafcf5f34f",
+                          "entries":  [
+                                          "MD5/",
+                                          "fg-01.bin",
+                                          "fg-02.bin",
+                                          "fg-optional-arabic.bin",
+                                          "fg-optional-brazilian.bin",
+                                          "fg-optional-chinese.bin",
+                                          "fg-optional-dutch.bin",
+                                          "fg-optional-french.bin",
+                                          "fg-optional-german.bin",
+                                          "fg-optional-italian.bin",
+                                          "fg-optional-japanese.bin",
+                                          "fg-optional-korean.bin",
+                                          "fg-optional-mexican.bin",
+                                          "fg-optional-polish.bin",
+                                          "fg-optional-spanish.bin",
+                                          "fg-optional-turkish.bin",
+                                          "setup.exe",
+                                          "Verify BIN files before installation.bat"
+                                      ],
+                          "steamAppId":  null,
+                          "folderPath":  "V:\\Download Torrent\\EA SPORTS FC 27 [FitGirl Repack]",
+                          "schemaVersion":  1,
+                          "exePath":  "V:\\Download Torrent\\EA SPORTS FC 27 [FitGirl Repack]\\setup.exe",
+                          "exeMetadata":  [
+                                              {
+                                                  "size":  4295699,
+                                                  "companyName":  "                                                            ",
+                                                  "relativePath":  "setup.exe",
+                                                  "fileVersion":  "                    ",
+                                                  "productName":  "EA SPORTS FC 27                                             ",
+                                                  "name":  "setup.exe",
+                                                  "productVersion":  "                    ",
+                                                  "originalFilename":  ""
+                                              }
+                                          ]
+                      }
+                  ],
+    "scannedAt":  "2026-11-29T03:34:39.7413613+03:00",
+    "rootPath":  "V:\\",
+    "generatorVer":  "2.6.1",
+    "manifestCount":  1,
+    "rootId":  "DRIVE_V",
+    "generator":  "CCMDM-Export.ps1",
+    "topLevel":  [
+                     {
+                         "exeHere":  false,
+                         "name":  "Download Torrent",
+                         "isDir":  true
+                     },
+                     {
+                         "exeHere":  false,
+                         "name":  "Store",
+                         "isDir":  true
+                     }
+                 ],
+    "schemaVersion":  1
+}
